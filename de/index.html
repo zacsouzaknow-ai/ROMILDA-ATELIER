@@ -1533,11 +1533,6 @@
         const saved = null; // language fixed by URL
         if (saved && translations[saved]) {
           initialLang = saved;
-        } else {
-          const browserLang = (navigator.language || '').slice(0, 2).toLowerCase();
-          if (translations[browserLang]) {
-            initialLang = browserLang;
-          }
         }
       } catch (e) {}
 
