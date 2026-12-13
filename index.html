@@ -7,6 +7,7 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" type="image/png" href="/images/favicon.png" />
   <link rel="apple-touch-icon" href="/images/logo.png" />
+  <link rel="preload" as="image" href="/images/atelier-hero.webp" fetchpriority="high" />
   <meta name="description" content="Costura e arranjos na Ericeira há mais de 40 anos. Barras, trocar fechos, apertar e alargar, vestidos de festa. Centro Comercial Ericeira, Loja 14. Seg–Sáb 14h–19h." />
   <meta name="keywords" content="costureira ericeira, arranjos de roupa ericeira, bainhas ericeira, troca de fechos éclair, atelier de costura ericeira, romilda atelier" />
   <meta name="google-site-verification" content="YBSrIaehzXz2vw98ZygE_dYcSMJ68gsS49tkvqBtWQA" />
@@ -69,7 +70,7 @@
     "@type": "LocalBusiness",
     "@id": "https://maps.google.com/maps?cid=5329890412688363642",
     "name": "Romilda Atelier",
-    "description": "Atelier de costura e arranjos na Ericeira, há mais de 40 anos. Bainhas, apertar e alargar, trocar fechos, fazer por medida e transformar peças.",
+    "description": "Costura e arranjos na Ericeira, há mais de 40 anos. Bainhas, apertar e alargar, trocar fechos, vestidos de festa e peças por medida.",
     "telephone": "+351923362351",
     "priceRange": "$$",
     "address": {
@@ -101,7 +102,19 @@
         "image": "https://romilda-atelier.ericeira.workers.dev/images/atelier-hero.jpg",
     "sameAs": [
       "https://www.instagram.com/romildaatelier"
-    ]
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Serviços de costura e arranjos",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bainhas" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Apertar e alargar roupa" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Trocar fechos" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Transformação de peças" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Arranjos em vestidos de festa" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Remendar e reparar" } }
+      ]
+    }
   }
   </script>
 
@@ -363,7 +376,7 @@
             <div class="relative rounded-3xl overflow-hidden bg-pureWhite shadow-roseSoft border border-silkBorder">
               <div class="aspect-[4/5] relative overflow-hidden bg-pastelBlush">
                 <img
-                  src="/images/atelier-hero.jpg"
+                  src="/images/atelier-hero.webp"
         alt="Romilda, costureira do Romilda Atelier na Ericeira, a sorrir junto à máquina de costura industrial"
         width="1080" height="1350" fetchpriority="high" decoding="async"
                   class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-700"
@@ -629,7 +642,7 @@
         <button type="button" onclick="openLightbox(this.querySelector('img').src)"
                 class="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-pureWhite border border-silkBorder shadow-roseSoft focus:outline-none cursor-pointer">
           <img loading="lazy" decoding="async"
-            src="/images/galeria-bainha-ganga.jpg"
+            src="/images/galeria-bainha-ganga.webp"
             alt="Bainha original em calças de ganga feita no Romilda Atelier, na Ericeira"
             width="1200" height="900"
             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -645,7 +658,7 @@
         <button type="button" onclick="openLightbox(this.querySelector('img').src)"
                 class="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-pureWhite border border-silkBorder shadow-roseSoft focus:outline-none cursor-pointer">
           <img loading="lazy" decoding="async"
-            src="/images/galeria-romilda-cabides.jpg"
+            src="/images/galeria-romilda-cabides.webp"
             alt="Romilda a sorrir no atelier, junto a cabides com peças de clientes prontas"
             width="1200" height="900"
             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -661,7 +674,7 @@
         <button type="button" onclick="openLightbox(this.querySelector('img').src)"
                 class="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-pureWhite border border-silkBorder shadow-roseSoft focus:outline-none cursor-pointer">
           <img loading="lazy" decoding="async"
-            src="/images/galeria-maquina-costura.jpg"
+            src="/images/galeria-maquina-costura.webp"
             alt="Máquina de costura industrial do Romilda Atelier com alfineteira rosa e fita métrica"
             width="1200" height="900"
             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
