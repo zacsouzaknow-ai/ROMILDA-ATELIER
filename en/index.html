@@ -654,6 +654,26 @@
           <p class="text-sm text-mauveSlate mt-2" data-i18n="quote_subtitle">Select the service you need and message us directly on WhatsApp. You can also send a photo of your garment in the chat.</p>
         </div>
 
+        <div class="mb-8">
+          <h3 class="font-serif text-xl sm:text-2xl font-semibold text-plumCharcoal text-center" data-i18n="how_title">How to ask for a price</h3>
+          <p class="text-sm text-mauveSlate mt-2 text-center" data-i18n="how_intro">So I can give you a better idea of the price and how long it will take, send me a photo of the garment on WhatsApp. It is simple:</p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 mt-5">
+            <div class="text-center">
+              <img src="../images/passo-peca-inteira.webp" alt="" loading="lazy" class="rounded-2xl w-full" />
+              <p class="text-sm text-mauveSlate mt-2" data-i18n="how_step1"><strong>One photo of the whole garment</strong>, laid out flat or being worn, so I can see what it is.</p>
+            </div>
+            <div class="text-center">
+              <img src="../images/passo-de-perto.webp" alt="" loading="lazy" class="rounded-2xl w-full" />
+              <p class="text-sm text-mauveSlate mt-2" data-i18n="how_step2"><strong>One close-up photo</strong> of what needs fixing — the zip, the tear, the hem, where it is tight or loose.</p>
+            </div>
+            <div class="text-center">
+              <img src="../images/passo-whatsapp.webp" alt="" loading="lazy" class="rounded-2xl w-full" />
+              <p class="text-sm text-mauveSlate mt-2" data-i18n="how_step3"><strong>Tell me what you would like done</strong> and, if you have a deadline, when you need it by.</p>
+            </div>
+          </div>
+          <p class="text-sm text-mauveSlate mt-5 text-center" data-i18n="how_end">With a photo I can almost always tell you the price. Sometimes I need to see the garment here in the shop to be sure — if so, I will tell you straight away.</p>
+        </div>
+
         <form id="quick-quote-form" class="grid grid-cols-1 sm:grid-cols-2 gap-5" onsubmit="handleCustomQuote(event)">
           <div>
             <label for="quote-service" class="block text-xs font-semibold uppercase tracking-wider text-velvetRose mb-2" data-i18n="quote_label_service">Service Type</label>
@@ -949,8 +969,14 @@
         footer_rights: 'Todos os direitos reservados.',
         status_open: 'Aberto agora · Praça da República nº 2, Loja 14',
         status_closed: 'Encerrado agora · Abre seg–sex 14:00–19:00, sáb 10:00–18:30 · Praça da República nº 2, Loja 14',
-        wa_default: 'Olá Romilda! Preciso de um arranjo de costura.',
-        wa_service_tpl: 'Olá Romilda! Queria um orçamento para: {service}.',
+        how_title: 'Como pedir orçamento',
+        how_intro: 'Para eu lhe dizer melhor o preço e o prazo, mande-me uma fotografia da peça no WhatsApp. É simples:',
+        how_step1: '<strong>Uma fotografia da peça inteira</strong>, esticada ou vestida, onde se veja bem o que é.',
+        how_step2: '<strong>Uma fotografia de perto</strong> do que precisa de arranjo — o fecho, o rasgão, a barra, onde aperta ou sobra.',
+        how_step3: '<strong>Diga-me o que quer fazer</strong> e, se tiver prazo, para quando precisa.',
+        how_end: 'Com a fotografia consigo quase sempre dizer-lhe o preço. Às vezes preciso de ver a peça aqui na loja para ter a certeza — nesse caso digo-lhe logo.',
+        wa_default: 'Olá Romilda! Preciso de um arranjo de costura.\nPeça:\nO que quero fazer:',
+        wa_service_tpl: 'Olá Romilda! Queria um orçamento para: {service}.\nPeça:',
         wa_custom_tpl: 'Olá Romilda! Queria um orçamento para "{service}"{garment}.'
       },
       en: {
@@ -1027,8 +1053,14 @@
         footer_rights: 'All rights reserved.',
         status_open: 'Open now · Praça da República nº 2, Shop 14',
         status_closed: 'Closed now · Opens Mon–Fri 14:00–19:00, Sat 10:00–18:30 · Praça da República nº 2, Shop 14',
-        wa_default: 'Hello Romilda Atelier! I would like to inquire about a clothing alteration.',
-        wa_service_tpl: 'Hello Romilda Atelier! I would like to request a quote for: {service}.',
+        how_title: 'How to ask for a price',
+        how_intro: 'So I can give you a better idea of the price and how long it will take, send me a photo of the garment on WhatsApp. It is simple:',
+        how_step1: '<strong>One photo of the whole garment</strong>, laid out flat or being worn, so I can see what it is.',
+        how_step2: '<strong>One close-up photo</strong> of what needs fixing — the zip, the tear, the hem, where it is tight or loose.',
+        how_step3: '<strong>Tell me what you would like done</strong> and, if you have a deadline, when you need it by.',
+        how_end: 'With a photo I can almost always tell you the price. Sometimes I need to see the garment here in the shop to be sure — if so, I will tell you straight away.',
+        wa_default: 'Hello Romilda Atelier! I would like to inquire about a clothing alteration.\nGarment:\nWhat I would like done:',
+        wa_service_tpl: 'Hello Romilda Atelier! I would like to request a quote for: {service}.\nGarment:',
         wa_custom_tpl: 'Hello Romilda Atelier! I would like to request a quote for "{service}"{garment}.'
       },
       de: {
@@ -1105,8 +1137,14 @@
         footer_rights: 'Alle Rechte vorbehalten.',
         status_open: 'Jetzt geöffnet · Praça da República nº 2, Laden 14',
         status_closed: 'Jetzt geschlossen · Öffnet Mo–Fr 14:00–19:00, Sa 10:00–18:30 · Praça da República nº 2, Laden 14',
-        wa_default: 'Hallo Romilda Atelier! Ich möchte gerne eine Schneidereiarbeit anfragen.',
-        wa_service_tpl: 'Hallo Romilda Atelier! Ich hätte gerne ein Angebot für: {service}.',
+        how_title: 'So fragen Sie den Preis an',
+        how_intro: 'Damit ich Ihnen Preis und Dauer besser sagen kann, schicken Sie mir ein Foto des Kleidungsstücks per WhatsApp. Es ist ganz einfach:',
+        how_step1: '<strong>Ein Foto des ganzen Kleidungsstücks</strong>, flach hingelegt oder angezogen, damit ich sehe, was es ist.',
+        how_step2: '<strong>Ein Foto von Nahem</strong> von dem, was gemacht werden muss — der Reißverschluss, der Riss, der Saum, wo es eng ist oder zu weit.',
+        how_step3: '<strong>Sagen Sie mir, was gemacht werden soll</strong>, und wenn Sie einen Termin haben, bis wann Sie es brauchen.',
+        how_end: 'Mit einem Foto kann ich Ihnen fast immer den Preis sagen. Manchmal muss ich das Stück hier im Laden sehen, um sicher zu sein — dann sage ich es Ihnen gleich.',
+        wa_default: 'Hallo Romilda Atelier! Ich möchte gerne eine Schneidereiarbeit anfragen.\nKleidungsstück:\nWas gemacht werden soll:',
+        wa_service_tpl: 'Hallo Romilda Atelier! Ich hätte gerne ein Angebot für: {service}.\nKleidungsstück:',
         wa_custom_tpl: 'Hallo Romilda Atelier! Ich hätte gerne ein Angebot für „{service}“{garment}.'
       },
       fr: {
@@ -1183,8 +1221,14 @@
         footer_rights: 'Tous droits réservés.',
         status_open: 'Ouvert maintenant · Praça da República nº 2, Boutique 14',
         status_closed: 'Fermé actuellement · Ouvre Lun–Ven 14h00–19h00, Sam 10h00–18h30 · Praça da República nº 2, Boutique 14',
-        wa_default: 'Bonjour Romilda Atelier ! Je souhaite obtenir des renseignements pour une retouche couture.',
-        wa_service_tpl: 'Bonjour Romilda Atelier ! Je souhaite demander un devis pour : {service}.',
+        how_title: 'Comment demander un prix',
+        how_intro: 'Pour que je puisse mieux vous dire le prix et le délai, envoyez-moi une photo du vêtement sur WhatsApp. C\'est simple :',
+        how_step1: '<strong>Une photo du vêtement entier</strong>, posé à plat ou porté, pour que je voie bien ce que c\'est.',
+        how_step2: '<strong>Une photo de près</strong> de ce qu\'il faut arranger — la fermeture, la déchirure, l\'ourlet, l\'endroit où ça serre ou où il y a trop de tissu.',
+        how_step3: '<strong>Dites-moi ce que vous voulez faire</strong> et, si vous avez une date, pour quand il vous le faut.',
+        how_end: 'Avec une photo, je peux presque toujours vous dire le prix. Parfois, j\'ai besoin de voir le vêtement ici à la boutique pour être sûre — dans ce cas, je vous le dis tout de suite.',
+        wa_default: 'Bonjour Romilda Atelier ! Je souhaite obtenir des renseignements pour une retouche couture.\nVêtement :\nCe que je veux faire :',
+        wa_service_tpl: 'Bonjour Romilda Atelier ! Je souhaite demander un devis pour : {service}.\nVêtement :',
         wa_custom_tpl: 'Bonjour Romilda Atelier ! Je souhaite demander un devis pour « {service} »{garment}.'
       },
       es: {
@@ -1261,8 +1305,14 @@
         footer_rights: 'Todos los derechos reservados.',
         status_open: 'Abierto ahora · Praça da República nº 2, Local 14',
         status_closed: 'Cerrado ahora · Abre Lun–Vie 14:00–19:00, Sáb 10:00–18:30 · Praça da República nº 2, Local 14',
-        wa_default: '¡Hola Romilda Atelier! Me gustaría pedir información sobre un arreglo de costura.',
-        wa_service_tpl: '¡Hola Romilda Atelier! Me gustaría pedir presupuesto para: {service}.',
+        how_title: 'Cómo pedir presupuesto',
+        how_intro: 'Para poder decirle mejor el precio y el plazo, envíeme una foto de la prenda por WhatsApp. Es sencillo:',
+        how_step1: '<strong>Una foto de la prenda entera</strong>, extendida o puesta, donde se vea bien qué es.',
+        how_step2: '<strong>Una foto de cerca</strong> de lo que hay que arreglar: la cremallera, el roto, el bajo, donde aprieta o sobra.',
+        how_step3: '<strong>Dígame qué quiere hacer</strong> y, si tiene fecha, para cuándo lo necesita.',
+        how_end: 'Con una foto casi siempre puedo decirle el precio. A veces necesito ver la prenda aquí en la tienda para estar segura; en ese caso se lo digo enseguida.',
+        wa_default: '¡Hola Romilda Atelier! Me gustaría pedir información sobre un arreglo de costura.\nPrenda:\nLo que quiero hacer:',
+        wa_service_tpl: '¡Hola Romilda Atelier! Me gustaría pedir un presupuesto para: {service}.\nPrenda:',
         wa_custom_tpl: '¡Hola Romilda Atelier! Me gustaría pedir presupuesto para «{service}»{garment}.'
       },
       uk: {
@@ -1339,8 +1389,14 @@
         footer_rights: 'Усі права захищено.',
         status_open: 'Зараз відчинено · Praça da República nº 2, Магазин 14',
         status_closed: 'Зараз зачинено · Відчиняємо Пн–Пт 14:00–19:00, Сб 10:00–18:30 · Praça da República nº 2, Магазин 14',
-        wa_default: 'Вітаю, Romilda Atelier! Хотів(ла) б дізнатися щодо ремонту або підгонки одягу.',
-        wa_service_tpl: 'Вітаю, Romilda Atelier! Підкажіть, будь ласка, вартість послуги: {service}.',
+        how_title: 'Як запитати вартість',
+        how_intro: 'Щоб я могла краще сказати вам ціну і строк, надішліть мені фото речі у WhatsApp. Це просто:',
+        how_step1: '<strong>Одне фото всієї речі</strong> — розкладеної або на вас, щоб було добре видно, що це.',
+        how_step2: '<strong>Одне фото зблизька</strong> того, що треба полагодити: блискавки, розриву, низу, місця, де тисне або є зайве.',
+        how_step3: '<strong>Скажіть, що ви хочете зробити</strong>, і якщо є строк — на коли вам потрібно.',
+        how_end: 'З фото я майже завжди можу сказати ціну. Іноді мені треба побачити річ тут, у крамниці, щоб бути впевненою, — тоді я одразу вам скажу.',
+        wa_default: 'Вітаю, Romilda Atelier! Хочу запитати про ремонт одягу.\nРіч:\nЩо хочу зробити:',
+        wa_service_tpl: 'Вітаю, Romilda Atelier! Хочу запитати вартість: {service}.\nРіч:',
         wa_custom_tpl: 'Вітаю, Romilda Atelier! Підкажіть, будь ласка, вартість послуги «{service}»{garment}.'
       }
     };
