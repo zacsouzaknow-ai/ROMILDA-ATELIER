@@ -65,9 +65,15 @@
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
         "opens": "14:00",
         "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "10:00",
+        "closes": "18:30"
       }
     ],
     "aggregateRating": {
@@ -135,7 +141,7 @@
       <div class="flex items-center gap-2.5">
         <span id="live-status-dot" class="inline-block w-2 h-2 rounded-full bg-deepBerry"></span>
         <span id="live-status-text" class="font-medium tracking-wide text-plumCharcoal">
-          Segunda a Sábado: 14:00 – 19:00 · Praça da República nº 2, Loja 14
+          Segunda a Sexta: 14:00 – 19:00 · Sábado: 10:00 – 18:30 · Praça da República nº 2, Loja 14
         </span>
       </div>
       <div class="flex items-center gap-4 text-mauveSlate">
@@ -325,7 +331,7 @@
             </div>
             <div class="flex items-center gap-2">
               <span class="w-1.5 h-1.5 rounded-full bg-pastelRose"></span>
-              <span data-i18n="trust_hours">Lunes a Sábado · 14:00 – 19:00</span>
+              <span data-i18n="trust_hours">Lun–Vie 14:00–19:00 · Sáb 10:00–18:30</span>
             </div>
             <div class="flex items-center gap-2">
               <span class="w-1.5 h-1.5 rounded-full bg-velvetRose"></span>
@@ -793,7 +799,7 @@
               </span>
               <div>
                 <strong class="block text-velvetRose font-semibold uppercase tracking-wider text-xs mb-1" data-i18n="loc_hours_label">Horario de Atención</strong>
-                <p class="text-plumCharcoal font-medium" data-i18n="loc_hours_weekdays">Lunes a Sábado: 14:00 – 19:00</p>
+                <p class="text-plumCharcoal font-medium" data-i18n="loc_hours_weekdays">Lunes a Viernes: 14:00 – 19:00 · Sábado: 10:00 – 18:30</p>
                 <p class="text-mauveSlate" data-i18n="loc_hours_sunday">Domingo: Cerrado</p>
               </div>
             </div>
@@ -886,7 +892,7 @@
         hero_cta_primary: 'Pedir Orçamento via WhatsApp',
         hero_cta_secondary: 'Praça da República nº 2, Loja 14',
         trust_rating: '5,0 no Google',
-        trust_hours: 'Segunda a Sábado · 14:00 – 19:00',
+        trust_hours: 'Seg–Sex 14:00–19:00 · Sáb 10:00–18:30',
         trust_center: 'Centro Comercial Ericeira',
         hero_photo_tag: 'Praça da República nº 2 · Loja 14',
         card_heritage_tag: 'Feito com Cuidado',
@@ -937,12 +943,12 @@
         loc_title: 'Morada & Horário',
         loc_addr_label: 'Morada',
         loc_hours_label: 'Horário de Funcionamento',
-        loc_hours_weekdays: 'Segunda a Sábado: 14:00 – 19:00',
+        loc_hours_weekdays: 'Segunda a Sexta: 14:00 – 19:00 · Sábado: 10:00 – 18:30',
         loc_hours_sunday: 'Encerrado ao domingo',
         loc_contact_label: 'Telemóvel & Instagram',
         footer_rights: 'Todos os direitos reservados.',
-        status_open: 'Aberto agora (até às 19:00) · Praça da República nº 2, Loja 14',
-        status_closed: 'Encerrado agora · Abre segunda a sábado, 14:00–19:00 · Praça da República nº 2, Loja 14',
+        status_open: 'Aberto agora · Praça da República nº 2, Loja 14',
+        status_closed: 'Encerrado agora · Abre seg–sex 14:00–19:00, sáb 10:00–18:30 · Praça da República nº 2, Loja 14',
         wa_default: 'Olá Romilda! Preciso de um arranjo de costura.',
         wa_service_tpl: 'Olá Romilda! Queria um orçamento para: {service}.',
         wa_custom_tpl: 'Olá Romilda! Queria um orçamento para "{service}"{garment}.'
@@ -964,7 +970,7 @@
         hero_cta_primary: 'Request Quote via WhatsApp',
         hero_cta_secondary: 'Praça da República nº 2, Shop 14',
         trust_rating: '5.0 on Google',
-        trust_hours: 'Monday to Saturday · 14:00 – 19:00',
+        trust_hours: 'Mon–Fri 14:00–19:00 · Sat 10:00–18:30',
         trust_center: 'Centro Comercial Ericeira',
         hero_photo_tag: 'Praça da República nº 2 · Unit 14',
         card_heritage_tag: 'Precision & Care',
@@ -1015,12 +1021,12 @@
         loc_title: 'Address & Hours',
         loc_addr_label: 'Address',
         loc_hours_label: 'Opening Hours',
-        loc_hours_weekdays: 'Monday to Saturday: 14:00 – 19:00',
+        loc_hours_weekdays: 'Monday to Friday: 14:00 – 19:00 · Saturday: 10:00 – 18:30',
         loc_hours_sunday: 'Sunday: Closed',
         loc_contact_label: 'Phone & Instagram',
         footer_rights: 'All rights reserved.',
-        status_open: 'Open now (until 19:00) · Praça da República nº 2, Shop 14',
-        status_closed: 'Closed now · Opens Mon–Sat, 14:00–19:00 · Praça da República nº 2, Shop 14',
+        status_open: 'Open now · Praça da República nº 2, Shop 14',
+        status_closed: 'Closed now · Opens Mon–Fri 14:00–19:00, Sat 10:00–18:30 · Praça da República nº 2, Shop 14',
         wa_default: 'Hello Romilda Atelier! I would like to inquire about a clothing alteration.',
         wa_service_tpl: 'Hello Romilda Atelier! I would like to request a quote for: {service}.',
         wa_custom_tpl: 'Hello Romilda Atelier! I would like to request a quote for "{service}"{garment}.'
@@ -1042,7 +1048,7 @@
         hero_cta_primary: 'Angebot per WhatsApp anfragen',
         hero_cta_secondary: 'Praça da República nº 2, Laden 14',
         trust_rating: '5,0 bei Google',
-        trust_hours: 'Montag bis Samstag · 14:00 – 19:00 Uhr',
+        trust_hours: 'Mo–Fr 14:00–19:00 · Sa 10:00–18:30 Uhr',
         trust_center: 'Centro Comercial Ericeira',
         hero_photo_tag: 'Praça da República nº 2 · Laden 14',
         card_heritage_tag: 'Präzision & Sorgfalt',
@@ -1093,12 +1099,12 @@
         loc_title: 'Adresse & Öffnungszeiten',
         loc_addr_label: 'Adresse',
         loc_hours_label: 'Öffnungszeiten',
-        loc_hours_weekdays: 'Montag bis Samstag: 14:00 – 19:00 Uhr',
+        loc_hours_weekdays: 'Montag bis Freitag: 14:00 – 19:00 · Samstag: 10:00 – 18:30 Uhr',
         loc_hours_sunday: 'Sonntag: Geschlossen',
         loc_contact_label: 'Telefon & Instagram',
         footer_rights: 'Alle Rechte vorbehalten.',
-        status_open: 'Jetzt geöffnet (bis 19:00) · Praça da República nº 2, Laden 14',
-        status_closed: 'Jetzt geschlossen · Öffnet Mo–Sa, 14:00–19:00 · Praça da República nº 2, Laden 14',
+        status_open: 'Jetzt geöffnet · Praça da República nº 2, Laden 14',
+        status_closed: 'Jetzt geschlossen · Öffnet Mo–Fr 14:00–19:00, Sa 10:00–18:30 · Praça da República nº 2, Laden 14',
         wa_default: 'Hallo Romilda Atelier! Ich möchte gerne eine Schneidereiarbeit anfragen.',
         wa_service_tpl: 'Hallo Romilda Atelier! Ich hätte gerne ein Angebot für: {service}.',
         wa_custom_tpl: 'Hallo Romilda Atelier! Ich hätte gerne ein Angebot für „{service}“{garment}.'
@@ -1120,7 +1126,7 @@
         hero_cta_primary: 'Demander un Devis sur WhatsApp',
         hero_cta_secondary: 'Praça da República nº 2, Boutique 14',
         trust_rating: '5,0 sur Google',
-        trust_hours: 'Lundi au Samedi · 14h00 – 19h00',
+        trust_hours: 'Lun–Ven 14h00–19h00 · Sam 10h00–18h30',
         trust_center: 'Centro Comercial Ericeira',
         hero_photo_tag: 'Praça da República nº 2 · Boutique 14',
         card_heritage_tag: 'Rigueur & Délicatesse',
@@ -1171,12 +1177,12 @@
         loc_title: 'Adresse & Horaires',
         loc_addr_label: 'Adresse',
         loc_hours_label: 'Horaires d’Ouverture',
-        loc_hours_weekdays: 'Lundi au Samedi : 14h00 – 19h00',
+        loc_hours_weekdays: 'Lundi au Vendredi : 14h00 – 19h00 · Samedi : 10h00 – 18h30',
         loc_hours_sunday: 'Dimanche : Fermé',
         loc_contact_label: 'Téléphone & Instagram',
         footer_rights: 'Tous droits réservés.',
-        status_open: 'Ouvert maintenant (jusqu’à 19h00) · Praça da República nº 2, Boutique 14',
-        status_closed: 'Fermé actuellement · Ouvre Lun–Sam, 14h00–19h00 · Praça da República nº 2, Boutique 14',
+        status_open: 'Ouvert maintenant · Praça da República nº 2, Boutique 14',
+        status_closed: 'Fermé actuellement · Ouvre Lun–Ven 14h00–19h00, Sam 10h00–18h30 · Praça da República nº 2, Boutique 14',
         wa_default: 'Bonjour Romilda Atelier ! Je souhaite obtenir des renseignements pour une retouche couture.',
         wa_service_tpl: 'Bonjour Romilda Atelier ! Je souhaite demander un devis pour : {service}.',
         wa_custom_tpl: 'Bonjour Romilda Atelier ! Je souhaite demander un devis pour « {service} »{garment}.'
@@ -1198,7 +1204,7 @@
         hero_cta_primary: 'Pedir Presupuesto por WhatsApp',
         hero_cta_secondary: 'Praça da República nº 2, Local 14',
         trust_rating: '5,0 en Google',
-        trust_hours: 'Lunes a Sábado · 14:00 – 19:00',
+        trust_hours: 'Lun–Vie 14:00–19:00 · Sáb 10:00–18:30',
         trust_center: 'Centro Comercial Ericeira',
         hero_photo_tag: 'Praça da República nº 2 · Local 14',
         card_heritage_tag: 'Rigor & Delicadeza',
@@ -1249,12 +1255,12 @@
         loc_title: 'Dirección & Horario',
         loc_addr_label: 'Dirección',
         loc_hours_label: 'Horario de Atención',
-        loc_hours_weekdays: 'Lunes a Sábado: 14:00 – 19:00',
+        loc_hours_weekdays: 'Lunes a Viernes: 14:00 – 19:00 · Sábado: 10:00 – 18:30',
         loc_hours_sunday: 'Domingo: Cerrado',
         loc_contact_label: 'Teléfono & Instagram',
         footer_rights: 'Todos los derechos reservados.',
-        status_open: 'Abierto ahora (hasta las 19:00) · Praça da República nº 2, Local 14',
-        status_closed: 'Cerrado ahora · Abre Lun–Sáb, 14:00–19:00 · Praça da República nº 2, Local 14',
+        status_open: 'Abierto ahora · Praça da República nº 2, Local 14',
+        status_closed: 'Cerrado ahora · Abre Lun–Vie 14:00–19:00, Sáb 10:00–18:30 · Praça da República nº 2, Local 14',
         wa_default: '¡Hola Romilda Atelier! Me gustaría pedir información sobre un arreglo de costura.',
         wa_service_tpl: '¡Hola Romilda Atelier! Me gustaría pedir presupuesto para: {service}.',
         wa_custom_tpl: '¡Hola Romilda Atelier! Me gustaría pedir presupuesto para «{service}»{garment}.'
@@ -1276,7 +1282,7 @@
         hero_cta_primary: 'Запитати Вартість у WhatsApp',
         hero_cta_secondary: 'Praça da República nº 2, Магазин 14',
         trust_rating: '5,0 у Google',
-        trust_hours: 'Понеділок – Субота · 14:00 – 19:00',
+        trust_hours: 'Пн–Пт 14:00–19:00 · Сб 10:00–18:30',
         trust_center: 'Centro Comercial Ericeira',
         hero_photo_tag: 'Praça da República nº 2 · Магазин 14',
         card_heritage_tag: 'Точність та Делікатність',
@@ -1327,12 +1333,12 @@
         loc_title: 'Адреса та Графік',
         loc_addr_label: 'Адреса',
         loc_hours_label: 'Графік Роботи',
-        loc_hours_weekdays: 'Понеділок – Субота: 14:00 – 19:00',
+        loc_hours_weekdays: 'Понеділок – П’ятниця: 14:00 – 19:00 · Субота: 10:00 – 18:30',
         loc_hours_sunday: 'Неділя: Вихідний',
         loc_contact_label: 'Телефон та Instagram',
         footer_rights: 'Усі права захищено.',
-        status_open: 'Зараз відчинено (до 19:00) · Praça da República nº 2, Магазин 14',
-        status_closed: 'Зараз зачинено · Відчиняємо Пн–Сб, 14:00–19:00 · Praça da República nº 2, Магазин 14',
+        status_open: 'Зараз відчинено · Praça da República nº 2, Магазин 14',
+        status_closed: 'Зараз зачинено · Відчиняємо Пн–Пт 14:00–19:00, Сб 10:00–18:30 · Praça da República nº 2, Магазин 14',
         wa_default: 'Вітаю, Romilda Atelier! Хотів(ла) б дізнатися щодо ремонту або підгонки одягу.',
         wa_service_tpl: 'Вітаю, Romilda Atelier! Підкажіть, будь ласка, вартість послуги: {service}.',
         wa_custom_tpl: 'Вітаю, Romilda Atelier! Підкажіть, будь ласка, вартість послуги «{service}»{garment}.'
@@ -1405,9 +1411,12 @@
 
         const weekday = lisbonParts.find(p => p.type === 'weekday')?.value;
         const hour = parseInt(lisbonParts.find(p => p.type === 'hour')?.value || '0', 10);
+        const minute = parseInt(lisbonParts.find(p => p.type === 'minute')?.value || '0', 10);
+        const mins = hour * 60 + minute;
 
         const isSunday = weekday === 'Sun';
-        const isOpen = !isSunday && hour >= 14 && hour < 19;
+        const isSaturday = weekday === 'Sat';
+        const isOpen = isSaturday ? (mins >= 600 && mins < 1110) : (!isSunday && mins >= 840 && mins < 1140);
 
         if (isOpen) {
           statusTextEl.textContent = dict.status_open;
