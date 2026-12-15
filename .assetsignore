@@ -1,2 +1,6 @@
+.git
+.wrangler
+node_modules
+.dev.vars*
 worker.js
 wrangler.jsonc
