@@ -140,8 +140,11 @@
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
       <div class="flex items-center gap-2.5">
         <span id="live-status-dot" class="inline-block w-2 h-2 rounded-full bg-deepBerry"></span>
-        <span id="live-status-text" class="font-medium tracking-wide text-plumCharcoal">
+        <span class="flex flex-col">
+          <span id="live-status-text" class="font-medium tracking-wide text-plumCharcoal">
           Segunda a Sexta: 14:00 – 19:00 · Sábado: 10:00 – 18:30 · Praça da República nº 2, Loja 14
+        </span>
+          <span id="live-status-sub" class="text-[11px] text-mauveSlate"></span>
         </span>
       </div>
       <div class="flex items-center gap-4 text-mauveSlate">
@@ -1057,6 +1060,12 @@
         footer_rights: 'Todos os direitos reservados.',
         status_open: 'Aberto agora · Praça da República nº 2, Loja 14',
         status_closed: 'Encerrado agora · Abre seg–sex 14:00–19:00, sáb 10:00–18:30 · Praça da República nº 2, Loja 14',
+        status_open_today: 'Aberto agora · Fecha hoje às {time}',
+        status_open_soon: 'Aberto agora · Fecha dentro de {mins} min',
+        status_closed_today: 'Fechado agora · Abre hoje às {time} (dentro de {wait})',
+        status_closed_tomorrow: 'Fechado agora · Abre amanhã às {time}',
+        status_closed_sunday: 'Fechado hoje (domingo) · Abre segunda às {time}',
+        status_sub: 'Seg–Sex 14:00–19:00 · Sáb 10:00–18:30 · Praça da República nº 2, Loja 14',
         how_title: 'Como pedir orçamento',
         how_intro: 'Para eu lhe dizer melhor o preço e o prazo, mande-me uma fotografia da peça no WhatsApp. É simples:',
         how_step1: 'Uma fotografia da peça inteira, esticada ou vestida, onde se veja bem o que é.',
@@ -1141,6 +1150,12 @@
         footer_rights: 'All rights reserved.',
         status_open: 'Open now · Praça da República nº 2, Shop 14',
         status_closed: 'Closed now · Opens Mon–Fri 14:00–19:00, Sat 10:00–18:30 · Praça da República nº 2, Shop 14',
+        status_open_today: 'Open now · Closes today at {time}',
+        status_open_soon: 'Open now · Closes in {mins} min',
+        status_closed_today: 'Closed now · Opens today at {time} (in {wait})',
+        status_closed_tomorrow: 'Closed now · Opens tomorrow at {time}',
+        status_closed_sunday: 'Closed today (Sunday) · Opens Monday at {time}',
+        status_sub: 'Mon–Fri 14:00–19:00 · Sat 10:00–18:30 · Praça da República nº 2, Shop 14',
         how_title: 'How to ask for a price',
         how_intro: 'So I can give you a better idea of the price and how long it will take, send me a photo of the garment on WhatsApp. It is simple:',
         how_step1: 'One photo of the whole garment, laid out flat or being worn, so I can see what it is.',
@@ -1225,6 +1240,12 @@
         footer_rights: 'Alle Rechte vorbehalten.',
         status_open: 'Jetzt geöffnet · Praça da República nº 2, Laden 14',
         status_closed: 'Jetzt geschlossen · Öffnet Mo–Fr 14:00–19:00, Sa 10:00–18:30 · Praça da República nº 2, Laden 14',
+        status_open_today: 'Jetzt geöffnet · Schließt heute um {time}',
+        status_open_soon: 'Jetzt geöffnet · Schließt in {mins} Min.',
+        status_closed_today: 'Jetzt geschlossen · Öffnet heute um {time} (in {wait})',
+        status_closed_tomorrow: 'Jetzt geschlossen · Öffnet morgen um {time}',
+        status_closed_sunday: 'Heute geschlossen (Sonntag) · Öffnet Montag um {time}',
+        status_sub: 'Mo–Fr 14:00–19:00 · Sa 10:00–18:30 · Praça da República nº 2, Loja 14',
         how_title: 'So fragen Sie den Preis an',
         how_intro: 'Damit ich Ihnen Preis und Dauer besser sagen kann, schicken Sie mir ein Foto des Kleidungsstücks per WhatsApp. Es ist ganz einfach:',
         how_step1: 'Ein Foto des ganzen Kleidungsstücks, flach hingelegt oder angezogen, damit ich sehe, was es ist.',
@@ -1309,6 +1330,12 @@
         footer_rights: 'Tous droits réservés.',
         status_open: 'Ouvert maintenant · Praça da República nº 2, Boutique 14',
         status_closed: 'Fermé actuellement · Ouvre Lun–Ven 14h00–19h00, Sam 10h00–18h30 · Praça da República nº 2, Boutique 14',
+        status_open_today: 'Ouvert · Ferme aujourd\'hui à {time}',
+        status_open_soon: 'Ouvert · Ferme dans {mins} min',
+        status_closed_today: 'Fermé · Ouvre aujourd\'hui à {time} (dans {wait})',
+        status_closed_tomorrow: 'Fermé · Ouvre demain à {time}',
+        status_closed_sunday: 'Fermé aujourd’hui (dimanche) · Ouvre lundi à {time}',
+        status_sub: 'Lun–Ven 14:00–19:00 · Sam 10:00–18:30 · Praça da República nº 2, Loja 14',
         how_title: 'Comment demander un prix',
         how_intro: 'Pour que je puisse mieux vous dire le prix et le délai, envoyez-moi une photo du vêtement sur WhatsApp. C\'est simple :',
         how_step1: 'Une photo du vêtement entier, posé à plat ou porté, pour que je voie bien ce que c\'est.',
@@ -1393,6 +1420,12 @@
         footer_rights: 'Todos los derechos reservados.',
         status_open: 'Abierto ahora · Praça da República nº 2, Local 14',
         status_closed: 'Cerrado ahora · Abre Lun–Vie 14:00–19:00, Sáb 10:00–18:30 · Praça da República nº 2, Local 14',
+        status_open_today: 'Abierto ahora · Cierra hoy a las {time}',
+        status_open_soon: 'Abierto ahora · Cierra en {mins} min',
+        status_closed_today: 'Cerrado ahora · Abre hoy a las {time} (en {wait})',
+        status_closed_tomorrow: 'Cerrado ahora · Abre mañana a las {time}',
+        status_closed_sunday: 'Cerrado hoy (domingo) · Abre el lunes a las {time}',
+        status_sub: 'Lun–Vie 14:00–19:00 · Sáb 10:00–18:30 · Praça da República nº 2, Loja 14',
         how_title: 'Cómo pedir presupuesto',
         how_intro: 'Para poder decirle mejor el precio y el plazo, envíeme una foto de la prenda por WhatsApp. Es sencillo:',
         how_step1: 'Una foto de la prenda entera, extendida o puesta, donde se vea bien qué es.',
@@ -1477,6 +1510,12 @@
         footer_rights: 'Усі права захищено.',
         status_open: 'Зараз відчинено · Praça da República nº 2, Магазин 14',
         status_closed: 'Зараз зачинено · Відчиняємо Пн–Пт 14:00–19:00, Сб 10:00–18:30 · Praça da República nº 2, Магазин 14',
+        status_open_today: 'Зараз відкрито · Зачиняється сьогодні о {time}',
+        status_open_soon: 'Зараз відкрито · Зачиняється за {mins} хв',
+        status_closed_today: 'Зараз зачинено · Відчиняється сьогодні о {time} (за {wait})',
+        status_closed_tomorrow: 'Зараз зачинено · Відчиняється завтра о {time}',
+        status_closed_sunday: 'Сьогодні зачинено (неділя) · Відчиняється в понеділок о {time}',
+        status_sub: 'Пн–Пт 14:00–19:00 · Сб 10:00–18:30 · Praça da República nº 2, Loja 14',
         how_title: 'Як запитати вартість',
         how_intro: 'Щоб я могла краще сказати вам ціну і строк, надішліть мені фото речі у WhatsApp. Це просто:',
         how_step1: 'Одне фото всієї речі — розкладеної або на вас, щоб було добре видно, що це.',
@@ -1540,6 +1579,7 @@
     function updateLiveStoreStatus() {
       const dict = translations[currentLang] || translations.pt;
       const statusTextEl = document.getElementById('live-status-text');
+      const statusSubEl = document.getElementById('live-status-sub');
       const statusDotEl = document.getElementById('live-status-dot');
       if (!statusTextEl || !statusDotEl) return;
 
@@ -1554,21 +1594,38 @@
         }).formatToParts(now);
 
         const weekday = lisbonParts.find(p => p.type === 'weekday')?.value;
-        const hour = parseInt(lisbonParts.find(p => p.type === 'hour')?.value || '0', 10);
+        const hour = parseInt(lisbonParts.find(p => p.type === 'hour')?.value || '0', 10) % 24;
         const minute = parseInt(lisbonParts.find(p => p.type === 'minute')?.value || '0', 10);
         const mins = hour * 60 + minute;
 
-        const isSunday = weekday === 'Sun';
-        const isSaturday = weekday === 'Sat';
-        const isOpen = isSaturday ? (mins >= 600 && mins < 1110) : (!isSunday && mins >= 840 && mins < 1140);
+        // [open, close] in minutes; null = closed all day. Index 0 = Sunday.
+        const schedule = [null, [840, 1140], [840, 1140], [840, 1140], [840, 1140], [840, 1140], [600, 1110]];
+        const dayIndex = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(weekday);
+        const today = schedule[dayIndex];
+        const fmt = m => String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
+        const fmtWait = m => m >= 60 ? Math.floor(m / 60) + 'h' + (m % 60 ? String(m % 60).padStart(2, '0') : '') : m + ' min';
 
-        if (isOpen) {
-          statusTextEl.textContent = dict.status_open;
-          statusDotEl.className = 'inline-block w-2 h-2 rounded-full bg-signaturePink animate-pulse';
+        let text, isOpen = false;
+        if (today && mins >= today[0] && mins < today[1]) {
+          isOpen = true;
+          const left = today[1] - mins;
+          text = left <= 60
+            ? dict.status_open_soon.replace('{mins}', left)
+            : dict.status_open_today.replace('{time}', fmt(today[1]));
+        } else if (today && mins < today[0]) {
+          text = dict.status_closed_today.replace('{time}', fmt(today[0])).replace('{wait}', fmtWait(today[0] - mins));
+        } else if (dayIndex === 0) {
+          text = dict.status_closed_sunday.replace('{time}', fmt(schedule[1][0]));
         } else {
-          statusTextEl.textContent = dict.status_closed;
-          statusDotEl.className = 'inline-block w-2 h-2 rounded-full bg-pastelRose';
+          const tomorrow = schedule[(dayIndex + 1) % 7];
+          text = tomorrow
+            ? dict.status_closed_tomorrow.replace('{time}', fmt(tomorrow[0]))
+            : dict.status_closed_sunday.replace('{time}', fmt(schedule[1][0]));
         }
+
+        statusTextEl.textContent = text;
+        if (statusSubEl) statusSubEl.textContent = dict.status_sub;
+        statusDotEl.className = 'inline-block w-2.5 h-2.5 rounded-full shrink-0 ' + (isOpen ? 'bg-green-500 animate-pulse' : 'bg-red-500');
       } catch (e) {
         statusTextEl.textContent = dict.loc_hours_weekdays;
       }
