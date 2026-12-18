@@ -3,3 +3,11 @@
 @media (min-width:640px){.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .flex-1{flex:1 1 0%}
 @media (min-width:768px){.md\:w-auto{width:auto}.md\:text-right{text-align:right}.md\:flex-none{flex:none}}
+
+/* FAQ accordion (details/summary) */
+.faq-item summary{list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:focus-visible{outline:2px solid rgb(190 24 93);outline-offset:4px;border-radius:1.5rem}
+.faq-item .faq-icon{transition:transform .2s ease}
+.faq-item[open] .faq-icon{transform:rotate(45deg)}
+.faq-item>p{padding:0 1.5rem 1.5rem}
