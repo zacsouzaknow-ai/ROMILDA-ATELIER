@@ -699,33 +699,33 @@
   </section>
 
   <!-- INTERACTIVE QUICK-QUOTE BUILDER (PURE WHITE + SOFT BLUSH CARD) -->
-  <section id="orcamento" class="py-20 sm:py-24 bg-pureWhite">
+  <section id="orcamento" class="py-12 sm:py-16 bg-pureWhite">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bg-pastelBlush/75 rounded-3xl p-8 sm:p-12 border border-silkBorder shadow-roseSoft">
-        <div class="text-center max-w-xl mx-auto mb-8">
+      <div class="bg-pastelBlush/75 rounded-3xl p-6 sm:p-8 border border-silkBorder shadow-roseSoft">
+        <div class="text-center max-w-xl mx-auto mb-6">
           <span class="text-xs font-semibold uppercase tracking-[0.22em] text-deepBerry block mb-2" data-i18n="quote_eyebrow">Прямий Зв’язок</span>
           <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-plumCharcoal" data-i18n="quote_title">Підготуйте Запит за 10 Секунд</h2>
           <p class="text-sm text-mauveSlate mt-2" data-i18n="quote_subtitle">Оберіть потрібну послугу та напишіть нам напряму в WhatsApp. У чаті також можна прикріпити фото речі.</p>
         </div>
 
-        <div class="mb-8">
+        <div class="mb-6">
           <h3 class="font-serif text-xl sm:text-2xl font-semibold text-plumCharcoal text-center" data-i18n="how_title">Як запитати вартість</h3>
           <p class="text-sm text-mauveSlate mt-2 text-center" data-i18n="how_intro">Щоб я могла краще сказати вам ціну і строк, надішліть мені фото речі у WhatsApp. Це просто:</p>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 mt-5">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-3">
             <div class="text-center">
-              <img src="../images/passo-peca-inteira.webp" alt="" loading="lazy" class="rounded-2xl w-full" />
+              <img src="../images/passo-peca-inteira.webp" alt="" loading="lazy" class="rounded-2xl w-36 mx-auto" />
               <p class="text-sm text-mauveSlate mt-2" data-i18n="how_step1"><strong>Одне фото всієї речі</strong> — розкладеної або на вас, щоб було добре видно, що це.</p>
             </div>
             <div class="text-center">
-              <img src="../images/passo-de-perto.webp" alt="" loading="lazy" class="rounded-2xl w-full" />
+              <img src="../images/passo-de-perto.webp" alt="" loading="lazy" class="rounded-2xl w-36 mx-auto" />
               <p class="text-sm text-mauveSlate mt-2" data-i18n="how_step2"><strong>Одне фото зблизька</strong> того, що треба полагодити: блискавки, розриву, низу, місця, де тисне або є зайве.</p>
             </div>
             <div class="text-center">
-              <img src="../images/passo-whatsapp.webp" alt="" loading="lazy" class="rounded-2xl w-full" />
+              <img src="../images/passo-whatsapp.webp" alt="" loading="lazy" class="rounded-2xl w-36 mx-auto" />
               <p class="text-sm text-mauveSlate mt-2" data-i18n="how_step3"><strong>Скажіть, що ви хочете зробити</strong>, і якщо є строк — на коли вам потрібно.</p>
             </div>
           </div>
-          <p class="text-sm text-mauveSlate mt-5 text-center" data-i18n="how_end">З фото я майже завжди можу сказати ціну. Іноді мені треба побачити річ тут, у крамниці, щоб бути впевненою, — тоді я одразу вам скажу.</p>
+          <p class="text-sm text-mauveSlate mt-3 text-center" data-i18n="how_end">З фото я майже завжди можу сказати ціну. Іноді мені треба побачити річ тут, у крамниці, щоб бути впевненою, — тоді я одразу вам скажу.</p>
         </div>
 
         <form id="quick-quote-form" class="grid grid-cols-1 sm:grid-cols-2 gap-5" onsubmit="handleCustomQuote(event)">
@@ -814,35 +814,50 @@
   </section>
 
   <!-- FREQUENTLY ASKED QUESTIONS -->
-  <section id="perguntas-frequentes" class="py-20 bg-pureWhite">
+  <section id="perguntas-frequentes" class="py-12 bg-pureWhite">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="mb-14">
+      <div class="mb-6">
         <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-plumCharcoal" data-i18n="faq_title">
           Часті запитання
         </h2>
       </div>
 
-      <div class="grid grid-cols-1 gap-6">
-        <div class="bg-pureWhite border border-silkBorder rounded-3xl p-8 shadow-roseSoft">
-          <h3 class="font-semibold text-velvetRose text-lg" data-i18n="faq_q1">Як попросити кошторис?</h3>
-          <p class="text-plumCharcoal leading-relaxed mt-3" data-i18n="faq_a1">Надішліть мені фото речі повністю та ще одне зблизька того, що треба підправити, і скажіть, що хочете зробити. За фото я майже завжди можу назвати ціну; якщо мені треба побачити річ у магазині, я одразу скажу.</p>
-        </div>
-        <div class="bg-pureWhite border border-silkBorder rounded-3xl p-8 shadow-roseSoft">
-          <h3 class="font-semibold text-velvetRose text-lg" data-i18n="faq_q2">Скільки часу займає ремонт?</h3>
-          <p class="text-plumCharcoal leading-relaxed mt-3" data-i18n="faq_a2">Залежить від речі та роботи, яку маю зараз. Надішліть мені фото, і я скажу точний строк. Якщо у вас є крайній термін, скажіть мені про це в першому повідомленні.</p>
-        </div>
-        <div class="bg-pureWhite border border-silkBorder rounded-3xl p-8 shadow-roseSoft">
-          <h3 class="font-semibold text-velvetRose text-lg" data-i18n="faq_q3">Чи робите ви вечірні сукні та пошиття за мірками?</h3>
-          <p class="text-plumCharcoal leading-relaxed mt-3" data-i18n="faq_a3">Так: низ, звузити чи розширити, бретелі, декольте та блискавка. Поговоріть зі мною, і ми подивимося, що потрібно вашій сукні.</p>
-        </div>
-        <div class="bg-pureWhite border border-silkBorder rounded-3xl p-8 shadow-roseSoft">
-          <h3 class="font-semibold text-velvetRose text-lg" data-i18n="faq_q4">Чи ціна фіксована?</h3>
-          <p class="text-plumCharcoal leading-relaxed mt-3" data-i18n="faq_a4">Вона залежить від речі та роботи. Тому я спочатку прошу фото: так я можу назвати точну ціну для вашого випадку, без сюрпризів.</p>
-        </div>
-        <div class="bg-pureWhite border border-silkBorder rounded-3xl p-8 shadow-roseSoft">
-          <h3 class="font-semibold text-velvetRose text-lg" data-i18n="faq_q5">Де знаходиться ательє?</h3>
-          <p class="text-plumCharcoal leading-relaxed mt-3" data-i18n="faq_a5">Я в Centro Comercial Ericeira, Praça da República nº 2, магазин 14. Мій графік: з понеділка по п’ятницю з 14:00 до 19:00, у суботу з 10:00 до 18:30. У неділю я зачинена.</p>
-        </div>
+      <div class="grid grid-cols-1 gap-3">
+        <details class="faq-item bg-pureWhite border border-silkBorder rounded-3xl shadow-roseSoft">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer px-6 py-5">
+            <h3 class="font-semibold text-velvetRose text-lg" data-i18n="faq_q1">Як попросити кошторис?</h3>
+            <span class="faq-icon text-velvetRose text-2xl leading-none shrink-0" aria-hidden="true">+</span>
+          </summary>
+          <p class="text-plumCharcoal leading-relaxed" data-i18n="faq_a1">Надішліть мені фото речі повністю та ще одне зблизька того, що треба підправити, і скажіть, що хочете зробити. За фото я майже завжди можу назвати ціну; якщо мені треба побачити річ у магазині, я одразу скажу.</p>
+        </details>
+        <details class="faq-item bg-pureWhite border border-silkBorder rounded-3xl shadow-roseSoft">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer px-6 py-5">
+            <h3 class="font-semibold text-velvetRose text-lg" data-i18n="faq_q2">Скільки часу займає ремонт?</h3>
+            <span class="faq-icon text-velvetRose text-2xl leading-none shrink-0" aria-hidden="true">+</span>
+          </summary>
+          <p class="text-plumCharcoal leading-relaxed" data-i18n="faq_a2">Залежить від речі та роботи, яку маю зараз. Надішліть мені фото, і я скажу точний строк. Якщо у вас є крайній термін, скажіть мені про це в першому повідомленні.</p>
+        </details>
+        <details class="faq-item bg-pureWhite border border-silkBorder rounded-3xl shadow-roseSoft">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer px-6 py-5">
+            <h3 class="font-semibold text-velvetRose text-lg" data-i18n="faq_q3">Чи робите ви вечірні сукні та пошиття за мірками?</h3>
+            <span class="faq-icon text-velvetRose text-2xl leading-none shrink-0" aria-hidden="true">+</span>
+          </summary>
+          <p class="text-plumCharcoal leading-relaxed" data-i18n="faq_a3">Так: низ, звузити чи розширити, бретелі, декольте та блискавка. Поговоріть зі мною, і ми подивимося, що потрібно вашій сукні.</p>
+        </details>
+        <details class="faq-item bg-pureWhite border border-silkBorder rounded-3xl shadow-roseSoft">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer px-6 py-5">
+            <h3 class="font-semibold text-velvetRose text-lg" data-i18n="faq_q4">Чи ціна фіксована?</h3>
+            <span class="faq-icon text-velvetRose text-2xl leading-none shrink-0" aria-hidden="true">+</span>
+          </summary>
+          <p class="text-plumCharcoal leading-relaxed" data-i18n="faq_a4">Вона залежить від речі та роботи. Тому я спочатку прошу фото: так я можу назвати точну ціну для вашого випадку, без сюрпризів.</p>
+        </details>
+        <details class="faq-item bg-pureWhite border border-silkBorder rounded-3xl shadow-roseSoft">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer px-6 py-5">
+            <h3 class="font-semibold text-velvetRose text-lg" data-i18n="faq_q5">Де знаходиться ательє?</h3>
+            <span class="faq-icon text-velvetRose text-2xl leading-none shrink-0" aria-hidden="true">+</span>
+          </summary>
+          <p class="text-plumCharcoal leading-relaxed" data-i18n="faq_a5">Я в Centro Comercial Ericeira, Praça da República nº 2, магазин 14. Мій графік: з понеділка по п’ятницю з 14:00 до 19:00, у суботу з 10:00 до 18:30. У неділю я зачинена.</p>
+        </details>
       </div>
     </div>
   </section>
