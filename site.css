@@ -11,3 +11,8 @@
 .faq-item .faq-icon{transition:transform .2s ease}
 .faq-item[open] .faq-icon{transform:rotate(45deg)}
 .faq-item>p{padding:0 1.5rem 1.5rem}
+
+/* Surfista x costura — arte animada inteira (16:9) no banner do rodapé */
+.surf-art{width:100%;height:auto;border-radius:1rem;display:block;background:#FDF2F7}
+.surf-stitch{margin:1.25rem auto 0;max-width:340px}
+.surf-stitch svg{width:100%;height:auto;display:block}
