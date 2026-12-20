@@ -16,3 +16,6 @@
 .surf-art{width:100%;height:auto;border-radius:1rem;display:block;background:#FDF2F7}
 .surf-stitch{margin:1.25rem auto 0;max-width:340px}
 .surf-stitch svg{width:100%;height:auto;display:block}
+
+/* sm:p-6 em falta no CSS compilado (cartão do rodapé) */
+@media (min-width:640px){.sm\:p-6{padding:1.5rem}}
