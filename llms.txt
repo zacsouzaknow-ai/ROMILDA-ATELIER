@@ -18,6 +18,7 @@ Romilda Atelier é o atelier de costura da Romilda, costureira com mais de 40 an
 - Segunda a sexta: 14h00–19h00
 - Sábado: 10h00–18h30
 - Domingo: fechado
+- Natal e Ano Novo 2026/27: 24 de dezembro aberto 10h00–18h00; fechado a 25 de dezembro e 1 de janeiro; restantes dias no horário normal (remover esta linha depois do Ano Novo)
 
 ## Serviços
 
