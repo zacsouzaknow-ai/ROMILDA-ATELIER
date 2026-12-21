@@ -75,6 +75,29 @@
         "closes": "18:30"
       }
     ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-25",
+        "validThrough": "2026-12-25",
+        "opens": "00:00",
+        "closes": "00:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2027-01-01",
+        "validThrough": "2027-01-01",
+        "opens": "00:00",
+        "closes": "00:00"
+      }
+    ],
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "5.0",
@@ -936,6 +959,7 @@
                 <strong class="block text-velvetRose font-semibold uppercase tracking-wider text-xs mb-1" data-i18n="loc_hours_label">Horario de Atención</strong>
                 <p class="text-plumCharcoal font-medium" data-i18n="loc_hours_weekdays">Lunes a Viernes: 14:00 – 19:00 · Sábado: 10:00 – 18:30</p>
                 <p class="text-mauveSlate" data-i18n="loc_hours_sunday">Domingo: Cerrado</p>
+                <p class="text-velvetRose font-medium mt-2" data-i18n="holiday_notice">En Navidad y Año Nuevo estaré aquí el 24 de diciembre de 10:00 a 18:00. Cierro los días 25 de diciembre y 1 de enero. Los demás días estoy en mi horario de siempre: de lunes a viernes de 14:00 a 19:00 y el sábado de 10:00 a 18:30. Si tiene una prenda para recoger antes de Navidad, pase por aquí hasta el día 24. ¡Felices fiestas! — Romilda</p>
               </div>
             </div>
 
@@ -1091,6 +1115,7 @@
         loc_hours_label: 'Horário de Funcionamento',
         loc_hours_weekdays: 'Segunda a Sexta: 14:00 – 19:00 · Sábado: 10:00 – 18:30',
         loc_hours_sunday: 'Encerrado ao domingo',
+        holiday_notice: 'No Natal e no Ano Novo, estou cá no dia 24 de dezembro das 10h às 18h. Fecho nos dias 25 de dezembro e 1 de janeiro. Nos outros dias estou no horário do costume: segunda a sexta das 14h às 19h e sábado das 10h às 18h30. Se tem uma peça para levantar antes do Natal, passe por cá até dia 24. Boas festas! — Romilda',
         loc_contact_label: 'Telemóvel & Instagram',
         footer_rights: 'Todos os direitos reservados.',
         status_open: 'Aberto agora · Praça da República nº 2, Loja 14',
@@ -1100,6 +1125,7 @@
         status_closed_today: 'Fechado agora · Abre hoje às {time} (dentro de {wait})',
         status_closed_tomorrow: 'Fechado agora · Abre amanhã às {time}',
         status_closed_sunday: 'Fechado hoje (domingo) · Abre segunda às {time}',
+        status_closed_next: 'Fechado agora · Abre a {date} às {time}',
         status_sub: 'Seg–Sex 14:00–19:00 · Sáb 10:00–18:30 · Praça da República nº 2, Loja 14',
         how_title: 'Como pedir orçamento',
         how_intro: 'Para eu lhe dizer melhor o preço e o prazo, mande-me uma fotografia da peça no WhatsApp. É simples:',
@@ -1192,6 +1218,7 @@
         loc_hours_label: 'Opening Hours',
         loc_hours_weekdays: 'Monday to Friday: 14:00 – 19:00 · Saturday: 10:00 – 18:30',
         loc_hours_sunday: 'Sunday: Closed',
+        holiday_notice: 'For Christmas and New Year, I will be here on 24 December from 10 am to 6 pm. I will be closed on 25 December and 1 January. On the other days I am here at my usual hours: Monday to Friday 2–7 pm and Saturday 10 am–6:30 pm. If you have a piece to collect before Christmas, please come by on the 24th. Happy holidays! — Romilda',
         loc_contact_label: 'Phone & Instagram',
         footer_rights: 'All rights reserved.',
         status_open: 'Open now · Praça da República nº 2, Shop 14',
@@ -1201,6 +1228,7 @@
         status_closed_today: 'Closed now · Opens today at {time} (in {wait})',
         status_closed_tomorrow: 'Closed now · Opens tomorrow at {time}',
         status_closed_sunday: 'Closed today (Sunday) · Opens Monday at {time}',
+        status_closed_next: 'Closed now · Opens on {date} at {time}',
         status_sub: 'Mon–Fri 14:00–19:00 · Sat 10:00–18:30 · Praça da República nº 2, Shop 14',
         how_title: 'How to ask for a price',
         how_intro: 'So I can give you a better idea of the price and how long it will take, send me a photo of the garment on WhatsApp. It is simple:',
@@ -1293,6 +1321,7 @@
         loc_hours_label: 'Öffnungszeiten',
         loc_hours_weekdays: 'Montag bis Freitag: 14:00 – 19:00 · Samstag: 10:00 – 18:30 Uhr',
         loc_hours_sunday: 'Sonntag: Geschlossen',
+        holiday_notice: 'An Weihnachten und Neujahr bin ich am 24. Dezember von 10 bis 18 Uhr für Sie da. Am 25. Dezember und am 1. Januar habe ich geschlossen. An den anderen Tagen bin ich zu meinen üblichen Zeiten da: Montag bis Freitag von 14 bis 19 Uhr und samstags von 10 bis 18:30 Uhr. Wenn Sie ein Kleidungsstück vor Weihnachten abholen möchten, kommen Sie bitte bis zum 24. vorbei. Frohe Festtage! — Romilda',
         loc_contact_label: 'Telefon & Instagram',
         footer_rights: 'Alle Rechte vorbehalten.',
         status_open: 'Jetzt geöffnet · Praça da República nº 2, Laden 14',
@@ -1302,6 +1331,7 @@
         status_closed_today: 'Jetzt geschlossen · Öffnet heute um {time} (in {wait})',
         status_closed_tomorrow: 'Jetzt geschlossen · Öffnet morgen um {time}',
         status_closed_sunday: 'Heute geschlossen (Sonntag) · Öffnet Montag um {time}',
+        status_closed_next: 'Jetzt geschlossen · Öffnet am {date} um {time}',
         status_sub: 'Mo–Fr 14:00–19:00 · Sa 10:00–18:30 · Praça da República nº 2, Loja 14',
         how_title: 'So fragen Sie den Preis an',
         how_intro: 'Damit ich Ihnen Preis und Dauer besser sagen kann, schicken Sie mir ein Foto des Kleidungsstücks per WhatsApp. Es ist ganz einfach:',
@@ -1394,6 +1424,7 @@
         loc_hours_label: 'Horaires d’Ouverture',
         loc_hours_weekdays: 'Lundi au Vendredi : 14h00 – 19h00 · Samedi : 10h00 – 18h30',
         loc_hours_sunday: 'Dimanche : Fermé',
+        holiday_notice: 'Pour Noël et le Nouvel An, je serai là le 24 décembre de 10h à 18h. Je serai fermée les 25 décembre et 1er janvier. Les autres jours, je suis là à mes horaires habituels : du lundi au vendredi de 14h à 19h et le samedi de 10h à 18h30. Si vous avez une pièce à récupérer avant Noël, passez avant le 24. Bonnes fêtes ! — Romilda',
         loc_contact_label: 'Téléphone & Instagram',
         footer_rights: 'Tous droits réservés.',
         status_open: 'Ouvert maintenant · Praça da República nº 2, Boutique 14',
@@ -1403,6 +1434,7 @@
         status_closed_today: 'Fermé · Ouvre aujourd\'hui à {time} (dans {wait})',
         status_closed_tomorrow: 'Fermé · Ouvre demain à {time}',
         status_closed_sunday: 'Fermé aujourd’hui (dimanche) · Ouvre lundi à {time}',
+        status_closed_next: 'Fermé maintenant · Ouvre le {date} à {time}',
         status_sub: 'Lun–Ven 14:00–19:00 · Sam 10:00–18:30 · Praça da República nº 2, Loja 14',
         how_title: 'Comment demander un prix',
         how_intro: 'Pour que je puisse mieux vous dire le prix et le délai, envoyez-moi une photo du vêtement sur WhatsApp. C\'est simple :',
@@ -1495,6 +1527,7 @@
         loc_hours_label: 'Horario de Atención',
         loc_hours_weekdays: 'Lunes a Viernes: 14:00 – 19:00 · Sábado: 10:00 – 18:30',
         loc_hours_sunday: 'Domingo: Cerrado',
+        holiday_notice: 'En Navidad y Año Nuevo estaré aquí el 24 de diciembre de 10:00 a 18:00. Cierro los días 25 de diciembre y 1 de enero. Los demás días estoy en mi horario de siempre: de lunes a viernes de 14:00 a 19:00 y el sábado de 10:00 a 18:30. Si tiene una prenda para recoger antes de Navidad, pase por aquí hasta el día 24. ¡Felices fiestas! — Romilda',
         loc_contact_label: 'Teléfono & Instagram',
         footer_rights: 'Todos los derechos reservados.',
         status_open: 'Abierto ahora · Praça da República nº 2, Local 14',
@@ -1504,6 +1537,7 @@
         status_closed_today: 'Cerrado ahora · Abre hoy a las {time} (en {wait})',
         status_closed_tomorrow: 'Cerrado ahora · Abre mañana a las {time}',
         status_closed_sunday: 'Cerrado hoy (domingo) · Abre el lunes a las {time}',
+        status_closed_next: 'Cerrado ahora · Abre el {date} a las {time}',
         status_sub: 'Lun–Vie 14:00–19:00 · Sáb 10:00–18:30 · Praça da República nº 2, Loja 14',
         how_title: 'Cómo pedir presupuesto',
         how_intro: 'Para poder decirle mejor el precio y el plazo, envíeme una foto de la prenda por WhatsApp. Es sencillo:',
@@ -1596,6 +1630,7 @@
         loc_hours_label: 'Графік Роботи',
         loc_hours_weekdays: 'Понеділок – П’ятниця: 14:00 – 19:00 · Субота: 10:00 – 18:30',
         loc_hours_sunday: 'Неділя: Вихідний',
+        holiday_notice: 'На Різдво та Новий рік я буду тут 24 грудня з 10:00 до 18:00. 25 грудня та 1 січня я зачинена. В інші дні я працюю за звичайним графіком: з понеділка по п’ятницю з 14:00 до 19:00, у суботу з 10:00 до 18:30. Якщо вам потрібно забрати річ перед Різдвом, завітайте до 24 грудня. Веселих свят! — Romilda',
         loc_contact_label: 'Телефон та Instagram',
         footer_rights: 'Усі права захищено.',
         status_open: 'Зараз відчинено · Praça da República nº 2, Магазин 14',
@@ -1605,6 +1640,7 @@
         status_closed_today: 'Зараз зачинено · Відчиняється сьогодні о {time} (за {wait})',
         status_closed_tomorrow: 'Зараз зачинено · Відчиняється завтра о {time}',
         status_closed_sunday: 'Сьогодні зачинено (неділя) · Відчиняється в понеділок о {time}',
+        status_closed_next: 'Зараз зачинено · Відчиняється {date} о {time}',
         status_sub: 'Пн–Пт 14:00–19:00 · Сб 10:00–18:30 · Praça da República nº 2, Loja 14',
         how_title: 'Як запитати вартість',
         how_intro: 'Щоб я могла краще сказати вам ціну і строк, надішліть мені фото речі у WhatsApp. Це просто:',
@@ -1678,6 +1714,9 @@
         const lisbonParts = new Intl.DateTimeFormat('en-GB', {
           timeZone: 'Europe/Lisbon',
           weekday: 'short',
+          year: 'numeric',
+          month: 'numeric',
+          day: 'numeric',
           hour: 'numeric',
           minute: 'numeric',
           hour12: false
@@ -1690,8 +1729,24 @@
 
         // [open, close] in minutes; null = closed all day. Index 0 = Sunday.
         const schedule = [null, [840, 1140], [840, 1140], [840, 1140], [840, 1140], [840, 1140], [600, 1110]];
+        // Christmas / New Year 2026-27 exceptions, confirmed by Romilda.
+        // Remove after 1 January 2027 together with the holiday notice.
+        const exceptions = { '2026-12-24': [600, 1080], '2026-12-25': null, '2027-01-01': null };
         const dayIndex = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(weekday);
-        const today = schedule[dayIndex];
+        const baseDate = Date.UTC(
+          parseInt(lisbonParts.find(p => p.type === 'year')?.value || '2026', 10),
+          parseInt(lisbonParts.find(p => p.type === 'month')?.value || '1', 10) - 1,
+          parseInt(lisbonParts.find(p => p.type === 'day')?.value || '1', 10)
+        );
+        const dateKey = offset => {
+          const d = new Date(baseDate + offset * 86400000);
+          return d.getUTCFullYear() + '-' + String(d.getUTCMonth() + 1).padStart(2, '0') + '-' + String(d.getUTCDate()).padStart(2, '0');
+        };
+        const hoursFor = offset => {
+          const key = dateKey(offset);
+          return key in exceptions ? exceptions[key] : schedule[(dayIndex + offset) % 7];
+        };
+        const today = hoursFor(0);
         const fmt = m => String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
         const fmtWait = m => m >= 60 ? Math.floor(m / 60) + 'h' + (m % 60 ? String(m % 60).padStart(2, '0') : '') : m + ' min';
 
@@ -1704,13 +1759,24 @@
             : dict.status_open_today.replace('{time}', fmt(today[1]));
         } else if (today && mins < today[0]) {
           text = dict.status_closed_today.replace('{time}', fmt(today[0])).replace('{wait}', fmtWait(today[0] - mins));
-        } else if (dayIndex === 0) {
-          text = dict.status_closed_sunday.replace('{time}', fmt(schedule[1][0]));
         } else {
-          const tomorrow = schedule[(dayIndex + 1) % 7];
-          text = tomorrow
-            ? dict.status_closed_tomorrow.replace('{time}', fmt(tomorrow[0]))
-            : dict.status_closed_sunday.replace('{time}', fmt(schedule[1][0]));
+          // Find the next opening day, honouring the date exceptions.
+          let offset = 1;
+          while (offset <= 8 && !hoursFor(offset)) offset++;
+          const next = hoursFor(offset);
+          if (dayIndex === 0 && offset === 1 && next) {
+            text = dict.status_closed_sunday.replace('{time}', fmt(next[0]));
+          } else if (offset === 1 && next) {
+            text = dict.status_closed_tomorrow.replace('{time}', fmt(next[0]));
+          } else if (next) {
+            const locales = { pt: 'pt-PT', en: 'en-GB', de: 'de-DE', fr: 'fr-FR', es: 'es-ES', uk: 'uk-UA' };
+            const dateStr = new Intl.DateTimeFormat(locales[currentLang] || 'pt-PT', {
+              day: 'numeric', month: 'short', timeZone: 'UTC'
+            }).format(new Date(baseDate + offset * 86400000));
+            text = dict.status_closed_next.replace('{date}', dateStr).replace('{time}', fmt(next[0]));
+          } else {
+            text = dict.status_closed;
+          }
         }
 
         statusTextEl.textContent = text;
