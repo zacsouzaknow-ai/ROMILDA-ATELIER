@@ -471,11 +471,12 @@
       </div>
 
       <!-- 6 Service Cards Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+      <div class="carousel-rail" style="display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:.25rem .25rem 1rem;scrollbar-width:none">
 
         <!-- Service 01 -->
-        <article class="group bg-porcelain rounded-3xl p-8 border border-silkBorder hover:border-deepBerry shadow-roseSoft hover:shadow-roseHover transition-all duration-300 flex flex-col justify-between">
+        <article class="group bg-porcelain rounded-3xl p-8 border border-silkBorder hover:border-deepBerry shadow-roseSoft hover:shadow-roseHover transition-all duration-300 flex flex-col justify-between" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center">
           <div>
+            <img loading="lazy" decoding="async" src="/images/galeria-bainha-maquina.webp" alt="Main guidant un jean sous l'aiguille de la machine" width="1200" height="675" style="width:100%;height:11rem;object-fit:cover;border-radius:1rem;margin-bottom:1.25rem" />
             <div class="flex items-center justify-between mb-6">
               <span class="font-serif text-2xl italic text-pastelRose">01</span>
               <span class="w-10 h-10 rounded-full bg-petalPink text-velvetRose flex items-center justify-center">
@@ -495,7 +496,7 @@
         </article>
 
         <!-- Service 02 -->
-        <article class="group bg-porcelain rounded-3xl p-8 border border-silkBorder hover:border-deepBerry shadow-roseSoft hover:shadow-roseHover transition-all duration-300 flex flex-col justify-between">
+        <article class="group bg-porcelain rounded-3xl p-8 border border-silkBorder hover:border-deepBerry shadow-roseSoft hover:shadow-roseHover transition-all duration-300 flex flex-col justify-between" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center">
           <div>
             <div class="flex items-center justify-between mb-6">
               <span class="font-serif text-2xl italic text-pastelRose">02</span>
@@ -516,7 +517,7 @@
         </article>
 
         <!-- Service 03 -->
-        <article class="group bg-porcelain rounded-3xl p-8 border border-silkBorder hover:border-deepBerry shadow-roseSoft hover:shadow-roseHover transition-all duration-300 flex flex-col justify-between">
+        <article class="group bg-porcelain rounded-3xl p-8 border border-silkBorder hover:border-deepBerry shadow-roseSoft hover:shadow-roseHover transition-all duration-300 flex flex-col justify-between" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center">
           <div>
             <div class="flex items-center justify-between mb-6">
               <span class="font-serif text-2xl italic text-pastelRose">03</span>
@@ -537,7 +538,7 @@
         </article>
 
         <!-- Service 04 -->
-        <article class="group bg-porcelain rounded-3xl p-8 border border-silkBorder hover:border-deepBerry shadow-roseSoft hover:shadow-roseHover transition-all duration-300 flex flex-col justify-between">
+        <article class="group bg-porcelain rounded-3xl p-8 border border-silkBorder hover:border-deepBerry shadow-roseSoft hover:shadow-roseHover transition-all duration-300 flex flex-col justify-between" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center">
           <div>
             <div class="flex items-center justify-between mb-6">
               <span class="font-serif text-2xl italic text-pastelRose">04</span>
@@ -558,8 +559,9 @@
         </article>
 
         <!-- Service 05 -->
-        <article class="group bg-porcelain rounded-3xl p-8 border border-silkBorder hover:border-deepBerry shadow-roseSoft hover:shadow-roseHover transition-all duration-300 flex flex-col justify-between">
+        <article class="group bg-porcelain rounded-3xl p-8 border border-silkBorder hover:border-deepBerry shadow-roseSoft hover:shadow-roseHover transition-all duration-300 flex flex-col justify-between" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center">
           <div>
+            <img loading="lazy" decoding="async" src="/images/galeria-vestido-verde.webp" alt="Robe de soirée verte en dentelle sur la table de l'atelier" width="1200" height="675" style="width:100%;height:11rem;object-fit:cover;border-radius:1rem;margin-bottom:1.25rem" />
             <div class="flex items-center justify-between mb-6">
               <span class="font-serif text-2xl italic text-pastelRose">05</span>
               <span class="w-10 h-10 rounded-full bg-petalPink text-velvetRose flex items-center justify-center">
@@ -579,7 +581,7 @@
         </article>
 
         <!-- Service 06 -->
-        <article class="group bg-porcelain rounded-3xl p-8 border border-silkBorder hover:border-deepBerry shadow-roseSoft hover:shadow-roseHover transition-all duration-300 flex flex-col justify-between">
+        <article class="group bg-porcelain rounded-3xl p-8 border border-silkBorder hover:border-deepBerry shadow-roseSoft hover:shadow-roseHover transition-all duration-300 flex flex-col justify-between" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center">
           <div>
             <div class="flex items-center justify-between mb-6">
               <span class="font-serif text-2xl italic text-pastelRose">06</span>
@@ -615,78 +617,43 @@
         <p class="text-mauveSlate text-sm sm:text-base" data-i18n="gallery_subtitle">Découvrez notre espace au Centro Comercial Ericeira — postes de couture, miroir d’essayage et finitions soignées. Cliquez pour agrandir.</p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Photo 1 -->
-        <button type="button" onclick="openLightbox(this.querySelector('img').src)"
-                class="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-pureWhite border border-silkBorder shadow-roseSoft focus:outline-none cursor-pointer">
-          <img loading="lazy" decoding="async"
-            src="/images/galeria-bainha-ganga.webp"
-            alt="Bainha original em calças de ganga feita no Romilda Atelier, na Ericeira"
-            width="1200" height="900"
-            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-          />
-          <div class="absolute inset-0 bg-velvetRose/0 group-hover:bg-velvetRose/15 transition-colors flex items-end justify-end p-4">
-            <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-pureWhite/95 text-velvetRose text-[11px] font-semibold px-3 py-1.5 rounded-full border border-silkBorder" data-i18n="gallery_zoom">Agrandir +</span>
-          </div>
-        </button>
-
-        <!-- Photo 2 -->
-        <button type="button" onclick="openLightbox(this.querySelector('img').src)"
-                class="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-pureWhite border border-silkBorder shadow-roseSoft focus:outline-none cursor-pointer">
-          <img loading="lazy" decoding="async"
-            src="/images/galeria-romilda-cabides.webp"
-            alt="Romilda a sorrir no atelier, junto a cabides com peças de clientes prontas"
-            width="1200" height="900"
-            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-          />
-          <div class="absolute inset-0 bg-velvetRose/0 group-hover:bg-velvetRose/15 transition-colors flex items-end justify-end p-4">
-            <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-pureWhite/95 text-velvetRose text-[11px] font-semibold px-3 py-1.5 rounded-full border border-silkBorder" data-i18n="gallery_zoom">Agrandir +</span>
-          </div>
-        </button>
-
-        <!-- Photo 3 -->
-        <button type="button" onclick="openLightbox(this.querySelector('img').src)"
-                class="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-pureWhite border border-silkBorder shadow-roseSoft focus:outline-none cursor-pointer">
-          <img loading="lazy" decoding="async"
-            src="/images/galeria-maquina-costura.webp"
-            alt="Máquina de costura industrial do Romilda Atelier com alfineteira rosa e fita métrica"
-            width="1200" height="900"
-            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-          />
-          <div class="absolute inset-0 bg-velvetRose/0 group-hover:bg-velvetRose/15 transition-colors flex items-end justify-end p-4">
-            <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-pureWhite/95 text-velvetRose text-[11px] font-semibold px-3 py-1.5 rounded-full border border-silkBorder" data-i18n="gallery_zoom">Agrandir +</span>
-          </div>
-        </button>
-
-        <!-- Photo 4 -->
-        <button type="button" onclick="openLightbox(this.querySelector('img').src)"
-                class="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-pureWhite border border-silkBorder shadow-roseSoft focus:outline-none cursor-pointer">
-          <img loading="lazy" decoding="async"
-            src="https://lh3.googleusercontent.com/grass-cs/AL4_8WgXfg9zlrYfSCK5ftfbiSctpvjDDx4EIxN-KuhNBfLYMppKKQJUPsNr6CGwKMm3tgGY2aIit93SY-6wYBwEnKMgbZ3yrH539aXEeEPAglaIlrkIUYKLlbHHt2H9W17G7SEqLfaiEKXAY-aK=s0"
-            alt="Romilda Atelier — Detalhe de acabamento e arranjos"
-            referrerpolicy="no-referrer"
-            onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/p/AF1QipPE5wsdw_luc9K1XsaW5xl8-PRR-zn8D7jk4h04';"
-            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-          />
-          <div class="absolute inset-0 bg-velvetRose/0 group-hover:bg-velvetRose/15 transition-colors flex items-end justify-end p-4">
-            <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-pureWhite/95 text-velvetRose text-[11px] font-semibold px-3 py-1.5 rounded-full border border-silkBorder" data-i18n="gallery_zoom">Agrandir +</span>
-          </div>
-        </button>
-
-        <!-- Photo 6 -->
-        <button type="button" onclick="openLightbox(this.querySelector('img').src)"
-                class="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-pureWhite border border-silkBorder shadow-roseSoft focus:outline-none cursor-pointer">
-          <img loading="lazy" decoding="async"
-            src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1i9qkSWTAj06u7bxdNRjaL4RbisqWcWGwB66WVnPvUwHuCRxNt3DjXJmZE4voTuZvNq6QtCrUYqZRGTQKYMOSdAkD-KuQRoXvIUNRWUve1uLUIVlBZ-LhElP-O9kPl-MFH3h3o-rkyF7O=s0"
-            alt="Romilda Atelier — Peças preparadas e espelho de provas"
-            referrerpolicy="no-referrer"
-            onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/p/AF1QipPE5wsdw_luc9K1XsaW5xl8-PRR-zn8D7jk4h04';"
-            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-          />
-          <div class="absolute inset-0 bg-velvetRose/0 group-hover:bg-velvetRose/15 transition-colors flex items-end justify-end p-4">
-            <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-pureWhite/95 text-velvetRose text-[11px] font-semibold px-3 py-1.5 rounded-full border border-silkBorder" data-i18n="gallery_zoom">Agrandir +</span>
-          </div>
-        </button>
+      <div class="carousel-rail" style="display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:.25rem .25rem 1rem;scrollbar-width:none">
+        <figure class="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-pureWhite border border-silkBorder shadow-roseSoft" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center;margin:0">
+          <button type="button" onclick="openLightbox(this.querySelector('img').src)" class="block w-full h-full focus:outline-none cursor-pointer" style="padding:0;border:0;background:none">
+          <img loading="lazy" decoding="async" src="/images/galeria-romilda-maquina.webp" alt="Romilda souriante près de la machine à coudre industrielle" width="1200" height="900" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          </button>
+          <figcaption class="absolute left-4 bottom-4 bg-pureWhite/95 text-velvetRose text-[11px] font-semibold px-3 py-1.5 rounded-full border border-silkBorder" data-i18n="gallery_cap_1">Moi, à ma machine</figcaption>
+        </figure>
+        <figure class="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-pureWhite border border-silkBorder shadow-roseSoft" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center;margin:0">
+          <button type="button" onclick="openLightbox(this.querySelector('img').src)" class="block w-full h-full focus:outline-none cursor-pointer" style="padding:0;border:0;background:none">
+          <img loading="lazy" decoding="async" src="/images/galeria-montra-atelier.webp" alt="Vitrine en verre du Romilda Atelier au Centro Comercial Ericeira" width="1200" height="900" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          </button>
+          <figcaption class="absolute left-4 bottom-4 bg-pureWhite/95 text-velvetRose text-[11px] font-semibold px-3 py-1.5 rounded-full border border-silkBorder" data-i18n="gallery_cap_2">La vitrine de l'atelier</figcaption>
+        </figure>
+        <figure class="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-pureWhite border border-silkBorder shadow-roseSoft" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center;margin:0">
+          <button type="button" onclick="openLightbox(this.querySelector('img').src)" class="block w-full h-full focus:outline-none cursor-pointer" style="padding:0;border:0;background:none">
+          <img loading="lazy" decoding="async" src="/images/galeria-bainha-maquina.webp" alt="Main guidant un jean sous l'aiguille de la machine" width="1200" height="900" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          </button>
+          <figcaption class="absolute left-4 bottom-4 bg-pureWhite/95 text-velvetRose text-[11px] font-semibold px-3 py-1.5 rounded-full border border-silkBorder" data-i18n="gallery_cap_3">Ourlet original sur jean</figcaption>
+        </figure>
+        <figure class="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-pureWhite border border-silkBorder shadow-roseSoft" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center;margin:0">
+          <button type="button" onclick="openLightbox(this.querySelector('img').src)" class="block w-full h-full focus:outline-none cursor-pointer" style="padding:0;border:0;background:none">
+          <img loading="lazy" decoding="async" src="/images/galeria-vestido-verde.webp" alt="Robe de soirée verte en dentelle sur la table de l'atelier" width="1200" height="900" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          </button>
+          <figcaption class="absolute left-4 bottom-4 bg-pureWhite/95 text-velvetRose text-[11px] font-semibold px-3 py-1.5 rounded-full border border-silkBorder" data-i18n="gallery_cap_4">Robe de soirée en dentelle</figcaption>
+        </figure>
+        <figure class="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-pureWhite border border-silkBorder shadow-roseSoft" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center;margin:0">
+          <button type="button" onclick="openLightbox(this.querySelector('img').src)" class="block w-full h-full focus:outline-none cursor-pointer" style="padding:0;border:0;background:none">
+          <img loading="lazy" decoding="async" src="/images/galeria-romilda-cabides-nova.webp" alt="Romilda souriante près des portants de vêtements" width="1200" height="900" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          </button>
+          <figcaption class="absolute left-4 bottom-4 bg-pureWhite/95 text-velvetRose text-[11px] font-semibold px-3 py-1.5 rounded-full border border-silkBorder" data-i18n="gallery_cap_5">Pièces prêtes à récupérer</figcaption>
+        </figure>
+        <figure class="group relative aspect-[4/3] rounded-3xl overflow-hidden bg-pureWhite border border-silkBorder shadow-roseSoft" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center;margin:0">
+          <button type="button" onclick="openLightbox(this.querySelector('img').src)" class="block w-full h-full focus:outline-none cursor-pointer" style="padding:0;border:0;background:none">
+          <img loading="lazy" decoding="async" src="/images/galeria-bainha-alfinetes.webp" alt="Mains épinglant l'ourlet original d'un jean" width="1200" height="900" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          </button>
+          <figcaption class="absolute left-4 bottom-4 bg-pureWhite/95 text-velvetRose text-[11px] font-semibold px-3 py-1.5 rounded-full border border-silkBorder" data-i18n="gallery_cap_6">Préparation d'un ourlet</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -1066,6 +1033,12 @@
         gallery_title: 'O Nosso Atelier',
         gallery_subtitle: 'A nossa loja no Centro Comercial Ericeira. Toque numa foto para ver maior.',
         gallery_zoom: 'Ampliar +',
+        gallery_cap_1: 'Eu, na minha máquina',
+        gallery_cap_2: 'A montra do atelier',
+        gallery_cap_3: 'Bainha original em ganga',
+        gallery_cap_4: 'Vestido de festa em renda',
+        gallery_cap_5: 'Peças prontas a levantar',
+        gallery_cap_6: 'A preparar uma bainha',
         quote_eyebrow: 'Fale Connosco',
         quote_title: 'Peça um Orçamento em 10 Segundos',
         quote_subtitle: 'Escolha o serviço e fale connosco no WhatsApp. Pode enviar uma foto da peça na conversa.',
@@ -1167,6 +1140,12 @@
         gallery_title: 'Our Atelier',
         gallery_subtitle: 'Inside our workshop at Centro Comercial Ericeira — sewing tables, fitting mirror, and meticulous hand-finishing. Click to enlarge.',
         gallery_zoom: 'Enlarge +',
+        gallery_cap_1: 'Me, at my machine',
+        gallery_cap_2: 'The atelier shopfront',
+        gallery_cap_3: 'Original jeans hem',
+        gallery_cap_4: 'Lace occasion dress',
+        gallery_cap_5: 'Garments ready to collect',
+        gallery_cap_6: 'Preparing a hem',
         quote_eyebrow: 'Direct Assistance',
         quote_title: 'Prepare Your Inquiry in 10 Seconds',
         quote_subtitle: 'Select the service you need and message us directly on WhatsApp. You can also send a photo of your garment in the chat.',
@@ -1268,6 +1247,12 @@
         gallery_title: 'Unser Atelier',
         gallery_subtitle: 'Einblick in unsere Werkstatt im Centro Comercial Ericeira — Nähplätze, Anprobespiegel und sorgfältige Verarbeitung. Klicken zum Vergrößern.',
         gallery_zoom: 'Vergrößern +',
+        gallery_cap_1: 'Ich an meiner Maschine',
+        gallery_cap_2: 'Unser Atelier von außen',
+        gallery_cap_3: 'Originalsaum an Jeans',
+        gallery_cap_4: 'Festkleid aus Spitze',
+        gallery_cap_5: 'Fertige Stücke zur Abholung',
+        gallery_cap_6: 'Einen Saum vorbereiten',
         quote_eyebrow: 'Direkter Kontakt',
         quote_title: 'Anfrage in 10 Sekunden senden',
         quote_subtitle: 'Wählen Sie die gewünschte Leistung und schreiben Sie uns direkt auf WhatsApp. Gerne können Sie dort auch ein Foto senden.',
@@ -1369,6 +1354,12 @@
         gallery_title: 'Notre Atelier',
         gallery_subtitle: 'Découvrez notre espace au Centro Comercial Ericeira — postes de couture, miroir d’essayage et finitions soignées. Cliquez pour agrandir.',
         gallery_zoom: 'Agrandir +',
+        gallery_cap_1: 'Moi, à ma machine',
+        gallery_cap_2: 'La vitrine de l'atelier',
+        gallery_cap_3: 'Ourlet original sur jean',
+        gallery_cap_4: 'Robe de soirée en dentelle',
+        gallery_cap_5: 'Pièces prêtes à récupérer',
+        gallery_cap_6: 'Préparation d'un ourlet',
         quote_eyebrow: 'Contact Direct',
         quote_title: 'Préparez Votre Demande en 10 Secondes',
         quote_subtitle: 'Sélectionnez le service souhaité et échangez directement avec nous sur WhatsApp. Vous pouvez également joindre une photo.',
@@ -1470,6 +1461,12 @@
         gallery_title: 'Nuestro Atelier',
         gallery_subtitle: 'Nuestro espacio en el Centro Comercial Ericeira — mesas de costura, espejo de pruebas y acabados cuidados al detalle. Haga clic para ampliar.',
         gallery_zoom: 'Ampliar +',
+        gallery_cap_1: 'Yo, en mi máquina',
+        gallery_cap_2: 'El escaparate del atelier',
+        gallery_cap_3: 'Bajo original en vaqueros',
+        gallery_cap_4: 'Vestido de fiesta de encaje',
+        gallery_cap_5: 'Prendas listas para recoger',
+        gallery_cap_6: 'Preparando un bajo',
         quote_eyebrow: 'Atención Directa',
         quote_title: 'Prepare su Consulta en 10 Segundos',
         quote_subtitle: 'Seleccione el servicio deseado y hable con nosotros directamente por WhatsApp. También puede enviar una foto de la prenda.',
@@ -1571,6 +1568,12 @@
         gallery_title: 'Наше Ательє',
         gallery_subtitle: 'Наш простір у Centro Comercial Ericeira — швейні столи, дзеркало для примірок та бездоганна обробка деталей. Натисніть, щоб збільшити.',
         gallery_zoom: 'Збільшити +',
+        gallery_cap_1: 'Я за своєю машинкою',
+        gallery_cap_2: 'Вітрина ательє',
+        gallery_cap_3: 'Оригінальний край джинсів',
+        gallery_cap_4: 'Мереживна вечірня сукня',
+        gallery_cap_5: 'Готові речі до видачі',
+        gallery_cap_6: 'Підготовка краю',
         quote_eyebrow: 'Прямий Зв’язок',
         quote_title: 'Підготуйте Запит за 10 Секунд',
         quote_subtitle: 'Оберіть потрібну послугу та напишіть нам напряму в WhatsApp. У чаті також можна прикріпити фото речі.',
