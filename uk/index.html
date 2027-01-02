@@ -704,8 +704,8 @@
         <div class="mb-6">
           <h3 class="font-serif text-xl sm:text-2xl font-semibold text-plumCharcoal text-center" data-i18n="how_title">Як запитати вартість</h3>
           <p class="text-sm text-mauveSlate mt-2 text-center" data-i18n="how_intro">Щоб я могла краще сказати вам ціну і строк, надішліть мені фото речі у WhatsApp. Це просто:</p>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-3">
-            <div class="text-center">
+          <div class="carousel-rail" style="display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:.25rem .25rem 1rem;scrollbar-width:none">
+            <div class="text-center bg-pureWhite border border-silkBorder rounded-3xl p-5" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center">
               <img src="../images/passo-peca-inteira.webp" alt="" loading="lazy" class="rounded-2xl w-36 mx-auto" />
               <p class="text-sm text-mauveSlate mt-2" data-i18n="how_step1"><strong>Одне фото всієї речі</strong> — розкладеної або на вас, щоб було добре видно, що це.</p>
             </div>
@@ -763,7 +763,7 @@
         <div class="flex flex-wrap items-center gap-4 w-full md:w-auto">
           <div class="w-full md:w-auto text-left md:text-right">
             <div class="text-deepBerry text-lg tracking-wider">★★★★★</div>
-            <div class="text-sm text-mauveSlate font-medium" data-i18n="reviews_badge">5,0 / 5,0 у Google Business</div>
+            <div class="text-sm text-mauveSlate font-medium" data-i18n="reviews_badge">5,0 у Google · 3 відгуки</div>
           </div>
           <a href="https://search.google.com/local/reviews?placeid=ChIJw0nblvknHw0RetAMZBeT90k" target="_blank" rel="noopener noreferrer"
              class="flex-1 md:flex-none text-center px-5 py-3 rounded-full bg-velvetRose hover:bg-deepBerry text-white text-xs font-semibold uppercase tracking-wider transition-colors" data-i18n="reviews_read">Читати Відгуки</a>
@@ -774,9 +774,9 @@
         </div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div class="carousel-rail" style="display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:.25rem .25rem 1rem;scrollbar-width:none">
         <!-- Review 1 -->
-        <blockquote class="bg-pureWhite border border-silkBorder rounded-3xl p-8 shadow-roseSoft flex flex-col justify-between">
+        <blockquote class="bg-pureWhite border border-silkBorder rounded-3xl p-8 shadow-roseSoft flex flex-col justify-between" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center">
           <div>
             <div class="text-deepBerry text-sm mb-4">★★★★★</div>
             <p class="font-serif text-2xl italic text-plumCharcoal leading-relaxed">
@@ -790,7 +790,7 @@
         </blockquote>
 
         <!-- Review 2 -->
-        <blockquote class="bg-pureWhite border border-silkBorder rounded-3xl p-8 shadow-roseSoft flex flex-col justify-between">
+        <blockquote class="bg-pureWhite border border-silkBorder rounded-3xl p-8 shadow-roseSoft flex flex-col justify-between" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center">
           <div>
             <div class="text-deepBerry text-sm mb-4">★★★★★</div>
             <p class="font-serif text-2xl italic text-plumCharcoal leading-relaxed">
@@ -800,6 +800,20 @@
           <footer class="mt-6 pt-4 border-t border-petalPink flex items-center justify-between text-sm">
             <span class="font-semibold tracking-wider uppercase text-velvetRose">Izabella Ester</span>
             <span class="text-mauveSlate" data-i18n="review_verified">Перевірений Клієнт · Google</span>
+          </footer>
+        </blockquote>
+
+        <!-- Review 3 -->
+        <blockquote class="bg-pureWhite border border-silkBorder rounded-3xl p-8 shadow-roseSoft flex flex-col justify-between" style="flex:0 0 82%;max-width:26rem;scroll-snap-align:center">
+          <div>
+            <div class="text-deepBerry text-sm mb-4">★★★★★</div>
+            <p class="font-serif text-2xl italic text-plumCharcoal leading-relaxed">
+              “Muito bem!”
+            </p>
+          </div>
+          <footer class="mt-6 pt-4 border-t border-petalPink flex items-center justify-between text-sm">
+            <span class="font-semibold tracking-wider uppercase text-velvetRose">Moritz Born</span>
+            <span class="text-mauveSlate" data-i18n="review_verified">Cliente Verificado · Google</span>
           </footer>
         </blockquote>
       </div>
@@ -1061,7 +1075,7 @@
         quote_submit: 'Pedir Orçamento no WhatsApp',
         reviews_eyebrow: 'Quem Já Veio',
         reviews_title: 'O Que Dizem os Clientes',
-        reviews_badge: '5,0 / 5,0 no Google Business',
+        reviews_badge: '5,0 no Google · 3 avaliações',
         reviews_cta: 'Avaliar',
         reviews_read: 'Ler Avaliações',
         review_verified: 'Cliente Verificado · Google',
@@ -1162,7 +1176,7 @@
         quote_submit: 'Request Quote on WhatsApp',
         reviews_eyebrow: 'Verified Testimonials',
         reviews_title: 'Trusted by Our Clients',
-        reviews_badge: '5.0 / 5.0 on Google Business',
+        reviews_badge: '5.0 on Google · 3 reviews',
         reviews_cta: 'Review',
         reviews_read: 'Read Reviews',
         review_verified: 'Verified Client · Google',
@@ -1263,7 +1277,7 @@
         quote_submit: 'Angebot auf WhatsApp anfragen',
         reviews_eyebrow: 'Verifizierte Bewertungen',
         reviews_title: 'Das Vertrauen unserer Kunden',
-        reviews_badge: '5,0 / 5,0 bei Google Business',
+        reviews_badge: '5,0 bei Google · 3 Bewertungen',
         reviews_cta: 'Bewerten',
         reviews_read: 'Bewertungen Lesen',
         review_verified: 'Verifizierter Kunde · Google',
@@ -1364,7 +1378,7 @@
         quote_submit: 'Demander un Devis sur WhatsApp',
         reviews_eyebrow: 'Témoignages Vérifiés',
         reviews_title: 'La Confiance de Nos Clients',
-        reviews_badge: '5,0 / 5,0 sur Google Business',
+        reviews_badge: '5,0 sur Google · 3 avis',
         reviews_cta: 'Avis',
         reviews_read: 'Lire les Avis',
         review_verified: 'Client Vérifié · Google',
@@ -1465,7 +1479,7 @@
         quote_submit: 'Pedir Presupuesto en WhatsApp',
         reviews_eyebrow: 'Testimonios Verificados',
         reviews_title: 'La Confianza de Nuestros Clientes',
-        reviews_badge: '5,0 / 5,0 en Google Business',
+        reviews_badge: '5,0 en Google · 3 reseñas',
         reviews_cta: 'Reseñar',
         reviews_read: 'Leer Reseñas',
         review_verified: 'Cliente Verificado · Google',
@@ -1566,7 +1580,7 @@
         quote_submit: 'Запитати Вартість у WhatsApp',
         reviews_eyebrow: 'Перевірені Відгуки',
         reviews_title: 'Довіра Наших Клієнтів',
-        reviews_badge: '5,0 / 5,0 у Google Business',
+        reviews_badge: '5,0 у Google · 3 відгуки',
         reviews_cta: 'Відгук',
         reviews_read: 'Читати Відгуки',
         review_verified: 'Перевірений Клієнт · Google',
@@ -1861,6 +1875,29 @@
       setLanguage(initialLang);
       setInterval(updateLiveStoreStatus, 60000);
     });
+  </script>
+
+  <script>
+  document.querySelectorAll('.carousel-rail').forEach(function(rail){
+    var wrap=document.createElement('div');
+    wrap.style.cssText='display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:.25rem';
+    var prev=document.createElement('button'),next=document.createElement('button'),dots=document.createElement('span');
+    prev.textContent='‹';next.textContent='›';prev.setAttribute('aria-label','Anterior');next.setAttribute('aria-label','Seguinte');
+    [prev,next].forEach(function(b){b.style.cssText='width:2.25rem;height:2.25rem;border-radius:999px;border:1px solid #f3d7e0;background:#fff;color:#a4133c;font-size:1.25rem;line-height:1;cursor:pointer'});
+    dots.style.cssText='color:#d98aa5;letter-spacing:.35rem;font-size:.55rem';
+    var cards=rail.children.length;
+    function render(){
+      var i=Math.round(rail.scrollLeft/(rail.scrollWidth/Math.max(cards,1)));
+      i=Math.max(0,Math.min(cards-1,i));
+      dots.textContent=Array.from({length:cards},function(_,k){return k===i?'●':'○'}).join(' ');
+    }
+    function go(dir){var w=rail.children[0]?rail.children[0].offsetWidth+16:300;rail.scrollBy({left:dir*w,behavior:'smooth'})}
+    prev.onclick=function(){go(-1)};next.onclick=function(){go(1)};
+    rail.addEventListener('scroll',render,{passive:true});
+    wrap.appendChild(prev);wrap.appendChild(dots);wrap.appendChild(next);
+    rail.parentNode.insertBefore(wrap,rail.nextSibling);
+    render();
+  });
   </script>
 </body>
 </html>
